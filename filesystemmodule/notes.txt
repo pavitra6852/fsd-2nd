@@ -1,0 +1,23 @@
+hello world!
+  
+
+  types of routing
+file based routing
+resource based routing
+
+
+exists hi nhi krte page to continous render hota rahega isliye hum else m condition check kr lenge 
+
+
+GET METHOD se data ko read krte h 
+post method (curd - fs module) new data database m add krna h toh
+put - puri profile update krni h 
+patch - partially profilr update krna h toh
+delete - delete the profile 
+
+
+single page rendering 
+client side rendering - data is fetched from data base is called client side rendering json format m hoga
+server side rendering - html page is gives that is given to the client rather than sorted data to render 
+
+3 types of data text html and json
