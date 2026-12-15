@@ -16,12 +16,3 @@ import fs from "fs";
 //     console.log("Immediate");
 // })
 
-fs.readFile("intro.txt", "utf8", (err, data) => {
-    console.log("File read");
-    setTimeout(() => {
-        console.log("Timeout");
-    }, 1000)
-    setImmediate(() => {
-        console.log("Immediate");
-    })
-});
