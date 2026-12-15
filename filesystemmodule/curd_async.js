@@ -21,10 +21,3 @@ fs.appendFile("newfile.txt", updateData , (err) => {
     console.log("Data appended successfully");
 });
 
-fs.rm("newfile.txt", (err) => {
-    if (err) {
-        console.error(err);
-        return;
-    }
-    console.log("File removed successfully");
-});
