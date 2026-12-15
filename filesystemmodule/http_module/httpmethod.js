@@ -6,8 +6,7 @@ const server = http.createServer((req, res) =>{
     console.log("server created")
     res.end("Welcome from Server")
 
-    //  res.statusCode = 200;
-    //  res.setHeader("Content-type", "text/plain")
+   
 
      res.writeHead(404, {
         "Content-Type": "text/html",
