@@ -9,8 +9,6 @@ eventEmitter.on("login", (data) => {
 
 
 
-eventEmitter.emit('login', { key: 'value' });
-
 
 
 
