@@ -92,3 +92,6 @@ app.post("/api/v1/books",(req,res)=>{
         })
     })
 
+app.listen(3000,()=>{
+    console.log("server is running....");
+})
